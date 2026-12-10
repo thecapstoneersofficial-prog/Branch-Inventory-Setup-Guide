@@ -1,0 +1,11 @@
+SHA-256 checksums for the Branch Inventory buyer package
+Check a file: Windows  certutil -hashfile <file> SHA256   |   macOS/Linux  shasum -a 256 <file>
+
+7c2fbb0e49ab8fa44d8800746be85ef594a0af56cb217f6a35dc1922596f7718  Branch_Inventory_Setup_Guide.pdf
+f0e7e25e0e6da6d87e38b3c811dec302cea500e779bcddd1ae2d6517f2a81a7e  README.md
+6762168dacbd884387188e33fc614a9964914403d03adc0e6c797243b7e4f877  sql/1_schema.sql
+5c6ea74254fcbeff3cf3c40a325e4eb3ea2f59271373fbbb7042f5cfc11d5f4b  sql/2_seed_settings.sql
+982f8bb1be0c806869836d176249bdfc404e412a62501436a49e134a7827fd30  sql/3_bootstrap_admin.sql
+f6be26260854476fdf5a63a092eb7fb1c74bfa12177865d84e18ecbc4a9c701c  sql/4_verify_install.sql
+18e70346da5983f33debae39e96733e3b61c2dbc0a7d7451106cb84e03d75e6e  supabase/config.toml
+0795d26ed0ee2683c9e978c511e04fec7a8f030e5c7f081a50408243f6247c14  supabase/functions/invite-staff/index.ts
